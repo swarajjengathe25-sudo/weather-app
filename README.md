@@ -17,8 +17,7 @@ This project allows users to:
 * OpenWeather API
 
 ## Live Demo
-
-Add your Vercel link here
+https://weather-app-seven-xi-35.vercel.app/
 
 ## Author
 
